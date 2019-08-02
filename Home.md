@@ -13,8 +13,8 @@ So [Flussonic](https://flussonic.com/flussonic-media-server) could your be choic
 ###3. install flussonic there with the following `curl -sSf https://flussonic.com/public/install.sh | sh` 
 and run it
 
-### . pull the "core" and make it executable over `chmod +x core`
+###4. pull the "core" and make it executable over `chmod +x core`
 
-### 5. fill in the login+pass, and launch `watch -n 360 ./core.sh`
+###5. fill in the login+pass, and launch `watch -n 360 ./core.sh`
 
 The streams from the Livepeer will be appearing the ondemand more every 360 seconds.
