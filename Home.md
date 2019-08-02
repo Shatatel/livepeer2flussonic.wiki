@@ -10,8 +10,8 @@ So [Flussonic](https://flussonic.com/flussonic-media-server) could your be choic
 
 2. get let's say Ubuntu 16.04 machine
 
-3. install flussonic there with the following `curl -sSf https://flussonic.com/public/install.sh | sh` 
-and run it
+3. install flussonic there and run it with the following
+`curl -sSf https://flussonic.com/public/install.sh | sh` 
 
 4. pull the "core" and make it executable over `chmod +x core`
 
