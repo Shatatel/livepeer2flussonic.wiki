@@ -14,6 +14,6 @@ So [Flussonic](https://flussonic.com/flussonic-media-server) could your choice t
 
 ###4. pull the "core" and make it executable over `chmod +x core`
 
-###5. fill in the login+pass, and lauch `watch -n 360 ./core.sh`
+###5. fill in the login+pass, and launch `watch -n 360 ./core.sh`
 
 The streams from the Livepeer will be appearing the ondemand more every 360 seconds.
